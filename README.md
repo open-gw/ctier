@@ -196,7 +196,9 @@ Specification **1.25.0** and reference example. Reference implementation:
 
 Specification 1.25.0 is archived at
 [doi.org/10.5281/zenodo.23831727](https://doi.org/10.5281/zenodo.23831727).
-The earlier DOI 10.5281/zenodo.22020288 resolves to Zenodo v0.1.2.
+Zenodo version labels do not always equal specification versions: specification
+1.0.0 is archived as Zenodo version v0.1.2, at 10.5281/zenodo.22020288, while for
+1.25.0 the two labels match.
 
 **Naming.** 1.0.0 — the archived specification at
 [doi.org/10.5281/zenodo.22020288](https://doi.org/10.5281/zenodo.22020288) —

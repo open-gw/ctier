@@ -16,7 +16,6 @@ keywords:
   - authorization
 license: CC-BY-4.0
 version: 1.25.0
-# DOI type to be confirmed by owner
 doi: 10.5281/zenodo.23831727
 date-released: "2026-10-31"
 repository-code: "https://github.com/open-gw/ctier"
